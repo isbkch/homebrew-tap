@@ -1,6 +1,6 @@
 cask "bloodtv" do
-  version "0.9.0"
-  sha256 "8a52f92e95a02e04d083e2986275b26dc48572f5bcc66b2ef2706fc9d93e65f3"
+  version "0.10.0"
+  sha256 "eecab7eabb29d49fb5278be47cb0eac589d7eebdab692040340834c1ab4ccbe2"
 
   url "https://github.com/isbkch/bloodtv/releases/download/v#{version}/BloodTV-#{version}-macos-arm64.zip"
   name "BloodTV"
